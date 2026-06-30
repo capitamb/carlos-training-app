@@ -1,0 +1,643 @@
+{
+  "athlete": {
+    "name": "Carlos Alberto Meneses Barrios",
+    "experience": "1 year / intermediate",
+    "goal": "Hypertrophy — aesthetic physique, balanced upper/lower, low body fat",
+    "gym": "Bodytech, Colombia",
+    "schedule": "5 days/week",
+    "sessionLength": "90-120 min",
+    "injuries": "none",
+    "supplements": [
+      "creatine",
+      "Carnivor Mass (post-workout, calorie-dense)"
+    ]
+  },
+  "program": {
+    "name": "12-Week Hypertrophy — Block Periodization",
+    "startDate": "2026-04-06",
+    "currentWeek": 1,
+    "cardio": "Zone 2, 20-25 min after every session",
+    "blocks": [
+      {
+        "name": "Volume",
+        "weeks": "1-4",
+        "rpe": "7-8",
+        "repRange": "8-12"
+      },
+      {
+        "name": "Intensity",
+        "weeks": "5-8",
+        "rpe": "8-9",
+        "repRange": "6-10"
+      },
+      {
+        "name": "Heavy",
+        "weeks": "9-11",
+        "rpe": "9",
+        "repRange": "4-6"
+      },
+      {
+        "name": "Deload",
+        "weeks": "12",
+        "rpe": "5-6",
+        "repRange": "8-10"
+      }
+    ]
+  },
+  "progressionRules": {
+    "loadingMethod": "RPE-based. Working weights are NOT 1RMs — never calculate % from them.",
+    "addWeightWhen": "Hits top of rep range at target RPE for 2 consecutive sessions",
+    "increments": {
+      "upperBodyCompound": "2.5 kg",
+      "lowerBodyCompound": "5 kg",
+      "accessories": "add reps before adding weight"
+    },
+    "deload": "Every 4-6 weeks or when fatigue/stalling is flagged (built in at week 12)",
+    "priority": "Compounds first, accessories for weak points",
+    "unitsNote": "Cable/machine stacks log in LB; barbell/dumbbell in KG. Each exercise carries its own unit field — keep them separate."
+  },
+  "workingWeights": [
+    {
+      "lift": "Barbell Bench Press",
+      "weight": 70,
+      "unit": "kg",
+      "status": "set",
+      "note": "Recalibrated down from 80"
+    },
+    {
+      "lift": "Incline DB Press",
+      "weight": 60,
+      "unit": "kg",
+      "status": "set",
+      "note": "Up from 55 after calibration"
+    },
+    {
+      "lift": "Pec Dec",
+      "weight": 95,
+      "unit": "lb",
+      "status": "calibrate",
+      "note": "Range 90-100, down from 120"
+    },
+    {
+      "lift": "Back Squat",
+      "weight": 80,
+      "unit": "kg",
+      "status": "set",
+      "note": ""
+    },
+    {
+      "lift": "Leg Curl",
+      "weight": 80,
+      "unit": "kg",
+      "status": "set",
+      "note": ""
+    },
+    {
+      "lift": "Romanian Deadlift",
+      "weight": 60,
+      "unit": "kg",
+      "status": "set",
+      "note": ""
+    },
+    {
+      "lift": "Conventional Deadlift",
+      "weight": 100,
+      "unit": "kg",
+      "status": "set",
+      "note": "Reserve — rotate onto leg day if pushing back density"
+    },
+    {
+      "lift": "Lat Pulldown",
+      "weight": 120,
+      "unit": "lb",
+      "status": "calibrate",
+      "note": "Confirm unit on machine"
+    },
+    {
+      "lift": "Barbell OHP",
+      "weight": 80,
+      "unit": "kg",
+      "status": "set",
+      "note": ""
+    },
+    {
+      "lift": "Lateral Raise (DB)",
+      "weight": 50,
+      "unit": "kg",
+      "status": "calibrate",
+      "note": "Likely too heavy for strict reps — confirm in session"
+    },
+    {
+      "lift": "Barbell Curl",
+      "weight": 40,
+      "unit": "kg",
+      "status": "set",
+      "note": ""
+    },
+    {
+      "lift": "Tricep Pushdown",
+      "weight": 60,
+      "unit": "kg",
+      "status": "reduce",
+      "note": "Reduce to protect technique"
+    }
+  ],
+  "split": [
+    {
+      "day": 1,
+      "name": "Chest + Triceps",
+      "exercises": [
+        {
+          "id": "d1-bench",
+          "order": 1,
+          "name": "Barbell Bench Press",
+          "sets": 4,
+          "repsMin": 8,
+          "repsMax": 10,
+          "weight": 70,
+          "unit": "kg",
+          "rpe": "7-8",
+          "status": "set",
+          "notes": "ALWAYS first, when fresh",
+          "videoUrl": ""
+        },
+        {
+          "id": "d1-incdb",
+          "order": 2,
+          "name": "Incline DB Press",
+          "sets": 3,
+          "repsMin": 10,
+          "repsMax": 12,
+          "weight": 60,
+          "unit": "kg",
+          "rpe": "7-8",
+          "status": "set",
+          "notes": "",
+          "videoUrl": ""
+        },
+        {
+          "id": "d1-pecdec",
+          "order": 3,
+          "name": "Pec Dec",
+          "sets": 3,
+          "repsMin": 12,
+          "repsMax": 15,
+          "weight": 95,
+          "unit": "lb",
+          "rpe": "7",
+          "status": "calibrate",
+          "notes": "Down from 120 lb",
+          "videoUrl": ""
+        },
+        {
+          "id": "d1-cablefly",
+          "order": 4,
+          "name": "Cable Fly",
+          "sets": 3,
+          "repsMin": 12,
+          "repsMax": 15,
+          "weight": null,
+          "unit": "lb",
+          "rpe": "7",
+          "status": "calibrate",
+          "notes": "Stretch + hard contraction",
+          "videoUrl": ""
+        },
+        {
+          "id": "d1-pushdown",
+          "order": 5,
+          "name": "Tricep Pushdown",
+          "sets": 3,
+          "repsMin": 10,
+          "repsMax": 12,
+          "weight": null,
+          "unit": "lb",
+          "rpe": "7-8",
+          "status": "reduce",
+          "notes": "Lower weight, clean technique",
+          "videoUrl": ""
+        },
+        {
+          "id": "d1-ohext",
+          "order": 6,
+          "name": "Overhead Tricep Ext",
+          "sets": 3,
+          "repsMin": 12,
+          "repsMax": 15,
+          "weight": null,
+          "unit": "lb",
+          "rpe": "7",
+          "status": "reduce",
+          "notes": "Lower weight, clean technique",
+          "videoUrl": ""
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "name": "Back + Biceps",
+      "focus": "Density bias — width is set, building mid-back thickness",
+      "exercises": [
+        {
+          "id": "d2-pullup",
+          "order": 1,
+          "name": "Pull-ups",
+          "sets": 4,
+          "repsMin": 8,
+          "repsMax": 10,
+          "weight": 0,
+          "unit": "bw",
+          "rpe": "8",
+          "status": "set",
+          "notes": "Width. At 3x10 clean → add load",
+          "videoUrl": ""
+        },
+        {
+          "id": "d2-csrow",
+          "order": 2,
+          "name": "Chest-Supported Row",
+          "sets": 4,
+          "repsMin": 8,
+          "repsMax": 10,
+          "weight": null,
+          "unit": "kg",
+          "rpe": "8",
+          "status": "calibrate",
+          "notes": "ANCHOR. Retract hard, squeeze 1s at top, control eccentric",
+          "videoUrl": ""
+        },
+        {
+          "id": "d2-cablerow",
+          "order": 3,
+          "name": "Seated Cable Row (neutral)",
+          "sets": 3,
+          "repsMin": 10,
+          "repsMax": 12,
+          "weight": null,
+          "unit": "lb",
+          "rpe": "7-8",
+          "status": "calibrate",
+          "notes": "Focus on squeezing shoulder blades together",
+          "videoUrl": ""
+        },
+        {
+          "id": "d2-pulldown",
+          "order": 4,
+          "name": "Lat Pulldown",
+          "sets": 3,
+          "repsMin": 10,
+          "repsMax": 12,
+          "weight": 120,
+          "unit": "lb",
+          "rpe": "7-8",
+          "status": "calibrate",
+          "notes": "Maintain width",
+          "videoUrl": ""
+        },
+        {
+          "id": "d2-facepull",
+          "order": 5,
+          "name": "Face Pull / Reverse Pec Dec",
+          "sets": 3,
+          "repsMin": 12,
+          "repsMax": 15,
+          "weight": null,
+          "unit": "lb",
+          "rpe": "7",
+          "status": "calibrate",
+          "notes": "Rear delt + mid trap",
+          "videoUrl": ""
+        },
+        {
+          "id": "d2-curl",
+          "order": 6,
+          "name": "Barbell Curl",
+          "sets": 3,
+          "repsMin": 10,
+          "repsMax": 12,
+          "weight": 40,
+          "unit": "kg",
+          "rpe": "7-8",
+          "status": "set",
+          "notes": "",
+          "videoUrl": ""
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "name": "Legs",
+      "exercises": [
+        {
+          "id": "d3-squat",
+          "order": 1,
+          "name": "Back Squat",
+          "sets": 4,
+          "repsMin": 8,
+          "repsMax": 8,
+          "weight": 80,
+          "unit": "kg",
+          "rpe": "7-8",
+          "status": "set",
+          "notes": "Main compound",
+          "videoUrl": ""
+        },
+        {
+          "id": "d3-legpress",
+          "order": 2,
+          "name": "Leg Press",
+          "sets": 3,
+          "repsMin": 10,
+          "repsMax": 12,
+          "weight": null,
+          "unit": "kg",
+          "rpe": "7-8",
+          "status": "calibrate",
+          "notes": "Quad volume",
+          "videoUrl": ""
+        },
+        {
+          "id": "d3-rdl",
+          "order": 3,
+          "name": "Romanian Deadlift",
+          "sets": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "weight": 60,
+          "unit": "kg",
+          "rpe": "7-8",
+          "status": "set",
+          "notes": "Posterior chain + erectors (feeds back density)",
+          "videoUrl": ""
+        },
+        {
+          "id": "d3-legcurl",
+          "order": 4,
+          "name": "Leg Curl",
+          "sets": 3,
+          "repsMin": 10,
+          "repsMax": 12,
+          "weight": 80,
+          "unit": "kg",
+          "rpe": "7-8",
+          "status": "set",
+          "notes": "Hamstring isolation",
+          "videoUrl": ""
+        },
+        {
+          "id": "d3-legext",
+          "order": 5,
+          "name": "Leg Extension",
+          "sets": 3,
+          "repsMin": 12,
+          "repsMax": 15,
+          "weight": null,
+          "unit": "lb",
+          "rpe": "7",
+          "status": "calibrate",
+          "notes": "Quad isolation",
+          "videoUrl": ""
+        },
+        {
+          "id": "d3-calf",
+          "order": 6,
+          "name": "Calf Raise",
+          "sets": 4,
+          "repsMin": 12,
+          "repsMax": 15,
+          "weight": null,
+          "unit": "kg",
+          "rpe": "7-8",
+          "status": "calibrate",
+          "notes": "",
+          "videoUrl": ""
+        }
+      ],
+      "optional": "Swap RDL for Conventional Deadlift (100 kg) when prioritizing back density"
+    },
+    {
+      "day": 4,
+      "name": "Chest + Shoulders",
+      "exercises": [
+        {
+          "id": "d4-incbb",
+          "order": 1,
+          "name": "Incline Barbell Press",
+          "sets": 4,
+          "repsMin": 8,
+          "repsMax": 10,
+          "weight": 70,
+          "unit": "kg",
+          "rpe": "7-8",
+          "status": "set",
+          "notes": "Upper chest, when fresh",
+          "videoUrl": ""
+        },
+        {
+          "id": "d4-ohp",
+          "order": 2,
+          "name": "Barbell / DB OHP",
+          "sets": 4,
+          "repsMin": 8,
+          "repsMax": 10,
+          "weight": 80,
+          "unit": "kg",
+          "rpe": "7-8",
+          "status": "set",
+          "notes": "Vertical press",
+          "videoUrl": ""
+        },
+        {
+          "id": "d4-machine",
+          "order": 3,
+          "name": "Machine Chest Press",
+          "sets": 3,
+          "repsMin": 10,
+          "repsMax": 12,
+          "weight": null,
+          "unit": "lb",
+          "rpe": "7-8",
+          "status": "calibrate",
+          "notes": "Chest volume",
+          "videoUrl": ""
+        },
+        {
+          "id": "d4-lateral",
+          "order": 4,
+          "name": "Lateral Raise (DB)",
+          "sets": 3,
+          "repsMin": 12,
+          "repsMax": 15,
+          "weight": null,
+          "unit": "kg",
+          "rpe": "7",
+          "status": "calibrate",
+          "notes": "STRICT, no swing",
+          "videoUrl": ""
+        },
+        {
+          "id": "d4-cablefly",
+          "order": 5,
+          "name": "Cable Fly",
+          "sets": 3,
+          "repsMin": 12,
+          "repsMax": 15,
+          "weight": null,
+          "unit": "lb",
+          "rpe": "7",
+          "status": "calibrate",
+          "notes": "",
+          "videoUrl": ""
+        },
+        {
+          "id": "d4-reardelt",
+          "order": 6,
+          "name": "Rear Delt Fly",
+          "sets": 3,
+          "repsMin": 15,
+          "repsMax": 15,
+          "weight": null,
+          "unit": "lb",
+          "rpe": "7",
+          "status": "calibrate",
+          "notes": "Balance + rear density",
+          "videoUrl": ""
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "name": "Arms + Core",
+      "exercises": [
+        {
+          "id": "d5-cgbp",
+          "order": 1,
+          "name": "Close Grip Bench Press",
+          "sets": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "weight": null,
+          "unit": "kg",
+          "rpe": "7-8",
+          "status": "calibrate",
+          "notes": "Triceps compound",
+          "videoUrl": ""
+        },
+        {
+          "id": "d5-preacher",
+          "order": 2,
+          "name": "Preacher Curl",
+          "sets": 3,
+          "repsMin": 8,
+          "repsMax": 10,
+          "weight": null,
+          "unit": "lb",
+          "rpe": "7-8",
+          "status": "calibrate",
+          "notes": "Biceps",
+          "videoUrl": ""
+        },
+        {
+          "id": "d5-pushdown",
+          "order": 3,
+          "name": "Tricep Pushdown",
+          "sets": 3,
+          "repsMin": 10,
+          "repsMax": 12,
+          "weight": null,
+          "unit": "lb",
+          "rpe": "7-8",
+          "status": "reduce",
+          "notes": "",
+          "videoUrl": ""
+        },
+        {
+          "id": "d5-hammer",
+          "order": 4,
+          "name": "Hammer Curl",
+          "sets": 3,
+          "repsMin": 10,
+          "repsMax": 12,
+          "weight": null,
+          "unit": "kg",
+          "rpe": "7-8",
+          "status": "calibrate",
+          "notes": "Brachialis / forearm",
+          "videoUrl": ""
+        },
+        {
+          "id": "d5-hlr",
+          "order": 5,
+          "name": "Hanging Leg Raise",
+          "sets": 3,
+          "repsMin": 12,
+          "repsMax": 15,
+          "weight": 0,
+          "unit": "bw",
+          "rpe": "7-8",
+          "status": "set",
+          "notes": "Core",
+          "videoUrl": ""
+        },
+        {
+          "id": "d5-crunch",
+          "order": 6,
+          "name": "Cable Crunch",
+          "sets": 3,
+          "repsMin": 12,
+          "repsMax": 15,
+          "weight": null,
+          "unit": "lb",
+          "rpe": "7-8",
+          "status": "calibrate",
+          "notes": "Core",
+          "videoUrl": ""
+        }
+      ],
+      "note": "Biceps/triceps can be supersetted to save time"
+    }
+  ],
+  "logSchema": {
+    "description": "One object per completed session. App appends these; never overwrite history. Pre-fill weights from workingWeights, let Carlos edit per set.",
+    "example": {
+      "date": "2026-04-08",
+      "day": 3,
+      "dayName": "Legs",
+      "week": 1,
+      "block": "Volume",
+      "entries": [
+        {
+          "exerciseId": "d3-squat",
+          "sets": [
+            {
+              "reps": 8,
+              "weight": 80,
+              "unit": "kg",
+              "rpe": 7
+            },
+            {
+              "reps": 8,
+              "weight": 80,
+              "unit": "kg",
+              "rpe": 8
+            },
+            {
+              "reps": 8,
+              "weight": 80,
+              "unit": "kg",
+              "rpe": 8
+            },
+            {
+              "reps": 7,
+              "weight": 80,
+              "unit": "kg",
+              "rpe": 8
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "sessionNotes": "Energy / sleep / how it felt"
+    }
+  }
+}
