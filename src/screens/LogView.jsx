@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { useParams, useNavigate } from 'react-router-dom'
+import { Link, useParams, useNavigate } from 'react-router-dom'
 import { buildDraft } from '../lib/sessionDraft.js'
 import { getExercise } from '../lib/program.js'
 import { getAppState, addSession, setAppState } from '../db/db.js'
@@ -55,21 +55,25 @@ export default function LogView() {
 
   return (
     <div>
-      <h1>Registrar — {draft.dayName}</h1>
-      <p className="muted">Semana {draft.week} · {draft.block.name} · objetivo {draft.block.repRange} @ RPE {draft.block.rpe}</p>
+      <Link className="back" to={`/day/${draft.day}`}>← Día {draft.day}</Link>
+      <p className="eyebrow">Registrar sesión</p>
+      <h1>{draft.dayName}</h1>
+      <p className="session-meta">Semana {draft.week} · {draft.block.name} · objetivo {draft.block.repRange} @ RPE {draft.block.rpe}</p>
 
       {draft.entries.map((entry, ei) => {
         const ex = getExercise(entry.exerciseId)
         return (
           <div className="card" key={entry.exerciseId}>
-            <strong>{ex?.name}</strong>
+            <div className="card-head">
+              <span className="ex-name">{ex?.name}</span>
+            </div>
             {entry.sets.map((set, si) => (
               <div className="set-row" key={si}>
-                <span>Serie {si + 1}</span>
+                <span className="set-label">S{si + 1}</span>
                 <label>reps<input aria-label={`reps serie ${si + 1}`} type="number" inputMode="numeric"
                   value={set.reps ?? ''} onChange={(e) => update(ei, si, 'reps', e.target.value)} /></label>
                 <label>peso<input aria-label={`peso serie ${si + 1}`} type="number" inputMode="decimal"
-                  value={set.weight ?? ''} placeholder={set.weight == null ? 'calibrar' : ''}
+                  value={set.weight ?? ''} placeholder={set.weight == null ? '?' : ''}
                   className={set.weight == null ? 'calibrate-input' : ''}
                   onChange={(e) => update(ei, si, 'weight', e.target.value)} /></label>
                 <span className="unit">{set.unit}</span>
@@ -87,11 +91,14 @@ export default function LogView() {
         )
       })}
 
-      <label>Nota de sesión (sueño / energía / cómo me sentí)
+      <label className="eyebrow">Nota de sesión — sueño / energía / cómo me sentí
         <textarea value={draft.sessionNotes}
           onChange={(e) => setDraft((d) => ({ ...d, sessionNotes: e.target.value }))} />
       </label>
-      <button onClick={save}>Guardar</button>
+
+      <div className="save-bar">
+        <button className="btn-primary" onClick={save}>Guardar</button>
+      </div>
     </div>
   )
 }

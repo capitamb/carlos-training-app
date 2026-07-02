@@ -18,14 +18,15 @@ export default function DayView() {
 
   return (
     <div>
-      <Link to="/">← Inicio</Link>
-      <h1>Día {day.day}: {day.name}</h1>
-      <p className="muted">Bloque {block.name} · objetivo {block.repRange} reps @ RPE {block.rpe}</p>
+      <Link className="back" to="/">← Inicio</Link>
+      <p className="eyebrow">Día {day.day}</p>
+      <h1>{day.name}</h1>
+      <p className="session-meta">Bloque {block.name} · objetivo {block.repRange} reps @ RPE {block.rpe}</p>
 
       {day.exercises.map((ex) => (
         <div className="card" key={ex.id}>
           <div className="card-head">
-            <Link to={`/history/${ex.id}`}><strong>{ex.name}</strong></Link>
+            <Link className="ex-name" to={`/history/${ex.id}`}>{ex.name}</Link>
             <StatusBadge status={ex.status} />
           </div>
           <p className="targets">
@@ -37,7 +38,9 @@ export default function DayView() {
         </div>
       ))}
 
-      <button onClick={() => nav(`/day/${day.day}/log`)}>Registrar este día</button>
+      <div className="save-bar">
+        <button className="btn-primary" onClick={() => nav(`/day/${day.day}/log`)}>Registrar este día</button>
+      </div>
     </div>
   )
 }

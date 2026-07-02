@@ -4,21 +4,21 @@ function toEmbed(url) {
 }
 
 export default function VideoLink({ url, name }) {
-  if (!url) return <p className="video-soon">🎥 Video próximamente</p>
+  if (!url) return <p className="video-soon">Video próximamente</p>
   const embed = toEmbed(url)
   return (
-    <div className="video">
+    <details className="video">
+      <summary>Ver técnica</summary>
       {embed && (
         <iframe
           title={`Demo ${name}`}
           src={embed}
-          width="100%"
           height="200"
           allowFullScreen
           loading="lazy"
         />
       )}
       <a href={url} target="_blank" rel="noreferrer">Abrir en YouTube</a>
-    </div>
+    </details>
   )
 }

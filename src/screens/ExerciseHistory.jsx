@@ -19,20 +19,21 @@ export default function ExerciseHistory() {
 
   return (
     <div>
-      <Link to="/">← Inicio</Link>
+      <Link className="back" to="/">← Inicio</Link>
+      <p className="eyebrow">Historial</p>
       <h1>{ex?.name ?? exerciseId}</h1>
 
       {series.length === 0 ? (
-        <p>Aún no hay registros de este ejercicio.</p>
+        <p className="muted">Aún no hay registros de este ejercicio.</p>
       ) : (
         <>
-          <div style={{ width: '100%', height: 220 }}>
+          <div className="chart-box">
             <ResponsiveContainer>
               <LineChart data={series}>
-                <XAxis dataKey="date" tick={{ fontSize: 11 }} />
-                <YAxis tick={{ fontSize: 11 }} unit={` ${unit}`} width={56} />
-                <Tooltip />
-                <Line type="monotone" dataKey="topWeight" stroke="#38bdf8" strokeWidth={2} />
+                <XAxis dataKey="date" tick={{ fontSize: 11, fill: '#8a8471' }} stroke="#e6e2d5" />
+                <YAxis tick={{ fontSize: 11, fill: '#8a8471' }} stroke="#e6e2d5" unit={` ${unit}`} width={56} />
+                <Tooltip contentStyle={{ borderRadius: 12, border: '1px solid #e6e2d5', fontFamily: 'Barlow' }} />
+                <Line type="monotone" dataKey="topWeight" stroke="#e8500a" strokeWidth={2.5} dot={{ fill: '#e8500a', r: 3 }} />
               </LineChart>
             </ResponsiveContainer>
           </div>
@@ -42,7 +43,10 @@ export default function ExerciseHistory() {
               const entry = s.entries.find((e) => e.exerciseId === exerciseId)
               return (
                 <li key={`${s.date}-${s.day}`} className="card">
-                  <strong>{s.date}</strong> · Semana {s.week} · {s.block}
+                  <div className="card-head">
+                    <strong>{s.date}</strong>
+                    <span className="muted">Semana {s.week} · {s.block}</span>
+                  </div>
                   <ul>
                     {entry.sets.map((set, i) => (
                       <li key={i}>{set.reps ?? '–'} × {set.weight ?? '–'} {set.unit} @ RPE {set.rpe ?? '–'}</li>

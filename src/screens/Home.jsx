@@ -51,31 +51,46 @@ export default function Home() {
 
   return (
     <div>
-      <h1>Mi entrenamiento</h1>
-      <label>Semana&nbsp;
-        <select aria-label="Semana" value={week} onChange={changeWeek}>
-          {Array.from({ length: 12 }, (_, i) => i + 1).map((w) => (
-            <option key={w} value={w}>{w}</option>
-          ))}
-        </select>
-      </label>
-      <p><strong>Bloque {block.name}</strong> · RPE {block.rpe} · {block.repRange} reps</p>
+      <header className="topbar">
+        <p className="eyebrow">Hipertrofia · 12 semanas</p>
+        <h1>Mi entrenamiento</h1>
+      </header>
 
-      <button onClick={() => nav(`/day/${nextDay}`)}>
-        Empezar hoy → Día {nextDay}: {nextDayName}
-      </button>
+      <section className="card week-panel">
+        <label>Semana
+          <select aria-label="Semana" value={week} onChange={changeWeek}>
+            {Array.from({ length: 12 }, (_, i) => i + 1).map((w) => (
+              <option key={w} value={w}>{w}</option>
+            ))}
+          </select>
+        </label>
+        <p className="block-line"><strong>Bloque {block.name}</strong> · RPE {block.rpe} · {block.repRange} reps</p>
+      </section>
 
-      <h2>Split</h2>
-      <ul className="day-list">
+      <section className="hero">
+        <p className="eyebrow">Hoy toca</p>
+        <div className="display hero-day">Día {nextDay}</div>
+        <p className="hero-name">{nextDayName}</p>
+        <button className="btn-primary" onClick={() => nav(`/day/${nextDay}`)}>
+          Empezar sesión
+        </button>
+      </section>
+
+      <h2>Split semanal</h2>
+      <nav className="split">
         {getDays().map((d) => (
-          <li key={d.day}><Link to={`/day/${d.day}`}>Día {d.day}: {d.name}</Link></li>
+          <Link className="split-row" key={d.day} to={`/day/${d.day}`}>
+            <span className="split-num display">{d.day}</span>
+            <span className="split-name">{d.name}</span>
+            <span className="chev">→</span>
+          </Link>
         ))}
-      </ul>
+      </nav>
 
-      <p className="cardio">🚴 Zona 2, 20-25 min después de cada sesión</p>
+      <p className="cardio">Zona 2 · 20-25 min después de cada sesión</p>
 
       <div className="backup">
-        <button onClick={exportHistory}>Exportar historial</button>
+        <button className="btn-ghost" onClick={exportHistory}>Exportar historial</button>
         <label className="import-btn">Importar historial
           <input type="file" accept="application/json" onChange={importHistory} hidden />
         </label>

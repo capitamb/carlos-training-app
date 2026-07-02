@@ -12,8 +12,8 @@ export default defineConfig({
         name: 'Carlos Training Tracker',
         short_name: 'Training',
         description: 'Programa de hipertrofia 12 semanas — registro de entrenamiento',
-        theme_color: '#0f172a',
-        background_color: '#0f172a',
+        theme_color: '#f6f4ee',
+        background_color: '#f6f4ee',
         display: 'standalone',
         start_url: '/',
         icons: [
