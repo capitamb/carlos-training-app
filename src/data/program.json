@@ -159,7 +159,7 @@
           "rpe": "7-8",
           "status": "set",
           "notes": "ALWAYS first, when fresh",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=vcBig73ojpE"
         },
         {
           "id": "d1-incdb",
@@ -173,7 +173,7 @@
           "rpe": "7-8",
           "status": "set",
           "notes": "",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=hChjZQhX1Ls"
         },
         {
           "id": "d1-pecdec",
@@ -187,7 +187,7 @@
           "rpe": "7",
           "status": "calibrate",
           "notes": "Down from 120 lb",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=H4mVGHaK2f4"
         },
         {
           "id": "d1-cablefly",
@@ -201,7 +201,7 @@
           "rpe": "7",
           "status": "calibrate",
           "notes": "Stretch + hard contraction",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=8Um35Es-ROE"
         },
         {
           "id": "d1-pushdown",
@@ -215,7 +215,7 @@
           "rpe": "7-8",
           "status": "reduce",
           "notes": "Lower weight, clean technique",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=_w-HpW70nSQ"
         },
         {
           "id": "d1-ohext",
@@ -229,7 +229,7 @@
           "rpe": "7",
           "status": "reduce",
           "notes": "Lower weight, clean technique",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=ny7Xx1CYkVg"
         }
       ]
     },
@@ -250,7 +250,7 @@
           "rpe": "8",
           "status": "set",
           "notes": "Width. At 3x10 clean → add load",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=sIvJTfGxdFo"
         },
         {
           "id": "d2-csrow",
@@ -264,7 +264,7 @@
           "rpe": "8",
           "status": "calibrate",
           "notes": "ANCHOR. Retract hard, squeeze 1s at top, control eccentric",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=lthUc2I9NNo"
         },
         {
           "id": "d2-cablerow",
@@ -278,7 +278,7 @@
           "rpe": "7-8",
           "status": "calibrate",
           "notes": "Focus on squeezing shoulder blades together",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=XaHV_8Nbyug"
         },
         {
           "id": "d2-pulldown",
@@ -292,7 +292,7 @@
           "rpe": "7-8",
           "status": "calibrate",
           "notes": "Maintain width",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=CAwf7n6Luuc"
         },
         {
           "id": "d2-facepull",
@@ -306,7 +306,7 @@
           "rpe": "7",
           "status": "calibrate",
           "notes": "Rear delt + mid trap",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=wnPX6Fwe-Fg"
         },
         {
           "id": "d2-curl",
@@ -320,7 +320,7 @@
           "rpe": "7-8",
           "status": "set",
           "notes": "",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=QZEqB6wUPxQ"
         }
       ]
     },
@@ -340,7 +340,7 @@
           "rpe": "7-8",
           "status": "set",
           "notes": "Main compound",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=bEv6CCg2BC8"
         },
         {
           "id": "d3-legpress",
@@ -354,7 +354,7 @@
           "rpe": "7-8",
           "status": "calibrate",
           "notes": "Quad volume",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=K5n2vg3oZa4"
         },
         {
           "id": "d3-rdl",
@@ -368,7 +368,7 @@
           "rpe": "7-8",
           "status": "set",
           "notes": "Posterior chain + erectors (feeds back density)",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=_oyxCn2iSjU"
         },
         {
           "id": "d3-legcurl",
@@ -382,7 +382,7 @@
           "rpe": "7-8",
           "status": "set",
           "notes": "Hamstring isolation",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=S367qaHeYWU"
         },
         {
           "id": "d3-legext",
@@ -396,7 +396,7 @@
           "rpe": "7",
           "status": "calibrate",
           "notes": "Quad isolation",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=ljO4jkwv8wQ"
         },
         {
           "id": "d3-calf",
@@ -410,7 +410,7 @@
           "rpe": "7-8",
           "status": "calibrate",
           "notes": "",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=SVtg-1loH4c"
         }
       ],
       "optional": "Swap RDL for Conventional Deadlift (100 kg) when prioritizing back density"
@@ -431,7 +431,7 @@
           "rpe": "7-8",
           "status": "set",
           "notes": "Upper chest, when fresh",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=SrqOu55lrYU"
         },
         {
           "id": "d4-ohp",
@@ -445,7 +445,7 @@
           "rpe": "7-8",
           "status": "set",
           "notes": "Vertical press",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=_RlRDWO2jfg"
         },
         {
           "id": "d4-machine",
@@ -459,7 +459,7 @@
           "rpe": "7-8",
           "status": "calibrate",
           "notes": "Chest volume",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=pLofEAcfsO8"
         },
         {
           "id": "d4-lateral",
@@ -473,7 +473,7 @@
           "rpe": "7",
           "status": "calibrate",
           "notes": "STRICT, no swing",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=pgrWjBfaFe8"
         },
         {
           "id": "d4-cablefly",
@@ -487,7 +487,7 @@
           "rpe": "7",
           "status": "calibrate",
           "notes": "",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=8Um35Es-ROE"
         },
         {
           "id": "d4-reardelt",
@@ -501,7 +501,7 @@
           "rpe": "7",
           "status": "calibrate",
           "notes": "Balance + rear density",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=v0rJuhEa59c"
         }
       ]
     },
@@ -521,7 +521,7 @@
           "rpe": "7-8",
           "status": "calibrate",
           "notes": "Triceps compound",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=UYJsFzqdgK4"
         },
         {
           "id": "d5-preacher",
@@ -535,7 +535,7 @@
           "rpe": "7-8",
           "status": "calibrate",
           "notes": "Biceps",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=e7X6G07KnPI"
         },
         {
           "id": "d5-pushdown",
@@ -549,7 +549,7 @@
           "rpe": "7-8",
           "status": "reduce",
           "notes": "",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=_w-HpW70nSQ"
         },
         {
           "id": "d5-hammer",
@@ -563,7 +563,7 @@
           "rpe": "7-8",
           "status": "calibrate",
           "notes": "Brachialis / forearm",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=8XLxfXROrTo"
         },
         {
           "id": "d5-hlr",
@@ -577,7 +577,7 @@
           "rpe": "7-8",
           "status": "set",
           "notes": "Core",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=vwl68EF9M2Q"
         },
         {
           "id": "d5-crunch",
@@ -591,7 +591,7 @@
           "rpe": "7-8",
           "status": "calibrate",
           "notes": "Core",
-          "videoUrl": ""
+          "videoUrl": "https://www.youtube.com/watch?v=0KEP6A1deBE"
         }
       ],
       "note": "Biceps/triceps can be supersetted to save time"
