@@ -330,6 +330,24 @@ textarea { width: 100%; min-height: 84px; padding: 12px; line-height: 1.4; resiz
 }
 .save-bar .btn-primary { max-width: 480px; margin: 0 auto; display: block; }
 
+/* ---------- Progresión ---------- */
+
+.prog-chip {
+  display: inline-block;
+  margin: 8px 0 0;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #e5f0e0;
+  color: #3f6212;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* ---------- Coach ---------- */
+
+.coach-answer { white-space: pre-wrap; line-height: 1.55; }
+.coach-error { color: var(--red); font-weight: 600; }
+
 /* ---------- Historial ---------- */
 
 .history-list { list-style: none; padding: 0; margin: 14px 0 0; }

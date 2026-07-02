@@ -87,6 +87,12 @@ export default function Home() {
         ))}
       </nav>
 
+      <Link className="split-row" to="/coach">
+        <span className="split-num display">🧠</span>
+        <span className="split-name">Coach — análisis con IA</span>
+        <span className="chev">→</span>
+      </Link>
+
       <p className="cardio">Zona 2 · 20-25 min después de cada sesión</p>
 
       <div className="backup">

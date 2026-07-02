@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams, useNavigate } from 'react-router-dom'
 import { getDay } from '../lib/program.js'
-import { getAppState } from '../db/db.js'
+import { getAppState, getAllSessions } from '../db/db.js'
 import { getBlockForWeek } from '../lib/blocks.js'
+import { suggestProgressions } from '../lib/progression.js'
 import StatusBadge from '../components/StatusBadge.jsx'
 import VideoLink from '../components/VideoLink.jsx'
 
@@ -11,7 +12,15 @@ export default function DayView() {
   const nav = useNavigate()
   const day = getDay(Number(dayNumber))
   const [week, setWeek] = useState(1)
-  useEffect(() => { getAppState().then((s) => setWeek(s.currentWeek)) }, [])
+  const [progressions, setProgressions] = useState({})
+  useEffect(() => {
+    getAppState().then((s) => setWeek(s.currentWeek))
+    getAllSessions().then((sessions) => {
+      const map = {}
+      for (const s of suggestProgressions(sessions)) map[s.exerciseId] = s
+      setProgressions(map)
+    })
+  }, [])
 
   if (!day) return <p>Día no encontrado.</p>
   const block = getBlockForWeek(week)
@@ -33,6 +42,9 @@ export default function DayView() {
             {ex.sets} × {ex.repsMin}-{ex.repsMax} @ RPE {ex.rpe} ·{' '}
             {ex.weight == null ? 'a calibrar' : `${ex.weight} ${ex.unit}`}
           </p>
+          {progressions[ex.id] && (
+            <p className="prog-chip">⬆ {progressions[ex.id].message}</p>
+          )}
           {ex.notes && <p className="notes">{ex.notes}</p>}
           <VideoLink url={ex.videoUrl} name={ex.name} />
         </div>
